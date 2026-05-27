@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>User Profile</h1>
+
+    <div class="card">
+        <h2>Student Username: </h2>
+        <p>{{ user.username }}</p>
+    </div>
+
+    <br>
+
+    <a href="/dashboard" class="btn">Dashboard</a>
+    <a href="/" class="btn">Inventory</a>
+    <a href="/logout" class="btn">Logout</a>
+
+</div>
+
+</body>
+</html>

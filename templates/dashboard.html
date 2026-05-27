@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Library Dashboard</h1>
+
+    <div class="card">
+        <h2>Total Books</h2>
+        <p>{{ total_books }}</p>
+    </div>
+
+    <div class="card">
+        <h2>Total Quantity</h2>
+        <p>{{ total_quantity }}</p>
+    </div>
+
+    <br>
+
+    <a href="/" class="btn">Inventory</a>
+    <a href="/profile" class="btn">Profile</a>
+    <a href="/logout" class="btn">Logout</a>
+
+</div>
+
+</body>
+</html>
